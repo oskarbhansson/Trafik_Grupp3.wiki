@@ -4,10 +4,6 @@ Möjligen ändra avgångsformat att istället för att det står att tåget går
 Bättre visuella möjligheter, visa t.ex. väderrapport då folk möjligen väljer att Gå istället för att ta buss ifall vädret visar sol. 
 
 
-Frågor till Per:
-
-vem är du?
-va gör du?
 
 
 Frågor till användare:
