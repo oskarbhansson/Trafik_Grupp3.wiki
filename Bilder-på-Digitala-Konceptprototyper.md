@@ -1,3 +1,2 @@
 **Bilder utan kronologisk ordning i designprocessen.**
-/Users/oskarhansson/Documents/Interaktionsdesign/Programmering 2/Trafik_Grupp3/trafikKoncept1.jpg
-/Users/oskarhansson/Documents/Interaktionsdesign/Programmering 2/Trafik_Grupp3/trafikKoncept2.jpg
+![](https://github.com/oskarbhansson/Trafik_Grupp3/blob/master/Trafik_Grupp3/img/trafikKoncept1.jpg?raw=true)
