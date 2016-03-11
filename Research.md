@@ -4,7 +4,7 @@
 
 _Ingen som kollar på nuvarande skärm. (Ointressant sätt som informationen presenteras eller irrelevant?)_
 
-**Elevsurvey med Resultat**
+**Användarsurvey med Resultat**
 
 
 
