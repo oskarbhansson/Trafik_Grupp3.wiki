@@ -8,6 +8,8 @@ _Ingen som kollar på nuvarande skärm. (Ointressant sätt som informationen pre
 
 ![](https://github.com/oskarbhansson/Trafik_Grupp3/blob/master/Skånetrafiken/ovrigt/SurveySkånetrafiken-1.png?raw=true)
 
+![](https://github.com/oskarbhansson/Trafik_Grupp3/blob/master/Skånetrafiken/ovrigt/SurveySkånetrafiken-2.png?raw=true)
+
 
 
 
