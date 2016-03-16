@@ -1,0 +1,2 @@
+![](https://raw.githubusercontent.com/oskarbhansson/Trafik_Grupp3/master/Sk%C3%A5netrafiken/project%20images/f%C3%A4rgPalett.png)
+![](https://raw.githubusercontent.com/oskarbhansson/Trafik_Grupp3/master/Sk%C3%A5netrafiken/project%20images/typSnitt.png)
